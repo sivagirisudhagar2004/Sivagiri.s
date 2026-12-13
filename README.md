@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-Sivanathan
-=======
 Situation
 
 “I was preparing to apply for front-end developer roles, but I didn’t have a centralized place to showcase my projects. I realized that having a generic resume wasn’t enough to prove my coding skills, and I needed a professional online presence to stand out to recruiters.”
@@ -19,5 +16,3 @@ Result
 
 
 
-
->>>>>>> development
