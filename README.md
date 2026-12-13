@@ -13,3 +13,6 @@ Action
 Result
 
 “The result was a fully responsive, lightweight portfolio that loads in under 1.5 seconds. It successfully showcased my projects and helped me land  interviews or freelance clients. By avoiding a framework, I solidified my understanding of the CSS box model and responsive design principles, which I now use to debug layouts quickly.”
+
+
+
